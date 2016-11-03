@@ -4,6 +4,9 @@ After checking out the developer forums at http://dragonprime.net, it seemed tha
 
 Thus, we sought to create our own rewrite, codenamed Daenerys :)
 
+## Overview
+* [[Gameplay Summary|Gameplay Summary]]
+
 ## Game Administration
 The game is not ready to be played or deployed as a playable environment yet :(
 * Installation
@@ -11,7 +14,7 @@ The game is not ready to be played or deployed as a playable environment yet :(
 
 ## Development
 * Development Environment
-* Architecture Overview
+* [[Architecture Overview|Architecture Overview]]
 * Scenes
 * Modules
 * Module Development
