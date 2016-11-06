@@ -16,7 +16,7 @@ Realms have scenes. Each scene has a description and a set of actions the user c
 
 ## The Game Object
 
-Throughout the code, you'll frequently encounter the [`Game`](https://github.com/lotgd/core/blob/master/src/Game.php) object.
+Throughout the code, you'll frequently encounter the [`Game`](https://github.com/lotgd/core/blob/master/src/Game.php) class, often with instance called `$g`. `Game` provides access to the database, the controllers and support for the game loop. Pretty much all operations go through the `Game` instance.
 
 ## Scenes and Navigation
 
@@ -28,7 +28,11 @@ To the user, a scene has a description and a navigation menu. For example, the L
   * (F)orges
   * Exit to (M)irkwood
 
-While the user sees these two parts of a scene, the database representation has, among other things, connections to other scenes, in a parent/child relationship.
+While the user sees these parts of a scene, the database representation has additional items, like connections to other scenes in parent/child relationships.
+
+When a user visits a location in the game, the corresponding `Scene` object's description, children and parent are fetched from the database. The navigation menu is generated from the children and parent scenes stored in the database. The resulting data is stored in the database as a `Viewpoint`, representing one user's visit to a scene. Module code can modify this description or navigation menu (or any other part of the `Viewpoint`) when the `Scene` is created (see how we implement the Visiting Elves below). Once its generated though, the `Viewpoint` is fixed for that user's visit to the scene. Get the current user's viewpoint via `$g->getViewpoint()`.
+
+Items in the navigation menu are called `Action`s and are grouped into `ActionGroup`s. Every `Viewpoint` has an `ActionGroup` with the ID `ActionGroup::DefaultGroup`.
 
 ## Core and Crate
 
