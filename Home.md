@@ -4,7 +4,7 @@ After checking out the developer forums at http://dragonprime.net, it seemed tha
 
 Thus, we sought to create our own rewrite, codenamed Daenerys :)
 
-## Status
+### Status
 
 LotGD (Daenerys) is in heavy development and is not suitable for gameplay right now. Check out the [[Contributing|Contributing]] section to learn how you can help!
 
