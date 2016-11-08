@@ -1,8 +1,12 @@
-Legend of the Green Dragon is a text-based RPG originally developed by Eric Stevens and JT Traub as a remake of and homage to the classic BBS Door game, Legend of the Red Dragon, by Seth Able Robinson. You can play it at numerous sites, including http://www.lotgd.net/.
+Legend of the Green Dragon (LotGD) is a text-based RPG originally developed by Eric Stevens and JT Traub as a remake of and homage to the classic BBS Door game, Legend of the Red Dragon, by Seth Able Robinson. You can play it at numerous sites, including http://www.lotgd.net/.
 
 After checking out the developer forums at http://dragonprime.net, it seemed that development had stalled, and specifically, any movement toward more modern technologies and decoupling the game from its web UI was non-existent.
 
 Thus, we sought to create our own rewrite, codenamed Daenerys :)
+
+## Status
+
+LotGD (Daenerys) is in heavy development and is not suitable for gameplay right now. Check out the [[Contributing|Contributing]] section to learn how you can help!
 
 ## Overview
 * [[Gameplay Summary|Gameplay Summary]]
