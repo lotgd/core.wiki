@@ -87,22 +87,22 @@ This context gives subscribers the opportunity to modify the `$viewpoint` based 
 Let's suppose we want to display the "Visiting Elves" navigation option inside the "Throne Room" only on even days. The "Visiting Elves" module subscribes to `h/lotgd/core/navigate-to/lotgd/wiki/throne-room`, so it can modify the "Throne Room" menu. Inside its event handler, there would be code like this:
 
 ```
-    public static function handleEvent(Game $g, string $event, array &$context)
-    {
-        // handleEvent() covers all subscribed events, so you need to check for
-        // a specific one.
-        switch ($event) {
-            case 'h/lotgd/core/navigate-to/lotgd/wiki/throne-room':
-                $viewpoint = $context['viewpoint'];
+public static function handleEvent(Game $g, string $event, array &$context)
+{
+    // handleEvent() covers all subscribed events, so you need to check for
+    // a specific one.
+    switch ($event) {
+        case 'h/lotgd/core/navigate-to/lotgd/wiki/throne-room':
+            $viewpoint = $context['viewpoint'];
 
-                if ($g->getTimeKeeper()->gameTime()->format('z') % 2 == 0) { // is this an even game day?
-                    $visitingElvesScene = self::findVisitingElvesScene(); // convenience function to find the elves scene, more on this later
-                    $viewpoint->removeActionsWithSceneId($visitingElvesScene->getId());
-                }
+            if ($g->getTimeKeeper()->gameTime()->format('z') % 2 == 0) { // is this an even game day?
+                $visitingElvesScene = self::findVisitingElvesScene(); // convenience function to find the elves scene, more on this later
+                $viewpoint->removeActionsWithSceneId($visitingElvesScene->getId());
+            }
 
-                break;
-        }
+            break;
     }
+}
 ```
 
 This code removes the "Visiting Elves" scene from the "Throne Room" menu on even days.
