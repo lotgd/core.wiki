@@ -16,6 +16,7 @@ The game is not ready to be played or deployed as a playable environment yet :(
 * [[Installation|Installation]]
 * Basic Administration
 * [[Configuration|Configuration]]
+* [[Finding and Installing Modules|Finding and Installing Modules]]
 
 ## Development
 * [[Development Environment|Development Environment]]
