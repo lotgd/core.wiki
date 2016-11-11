@@ -60,7 +60,7 @@ Get the current user's viewpoint via `$g->getViewpoint()`.
 
 ### Navigation
 
-Items in the navigation menu are called `Action`s and are grouped into `ActionGroup`s. Both `Action`s and `ActionGroup`s have unique identifiers to help in referencing them. Every `Viewpoint` has at least one `ActionGroup` with the ID `ActionGroup::DefaultGroup`. By default, navigation items targeting the user's previous scene and all children of the active scene will be placed in the `DefaultGroup`.
+Items in the navigation menu are instances of the `Action` class and are grouped into instances of the `ActionGroup` class. Both `Action` and `ActionGroup` have unique identifiers to help in referencing them. Every `Viewpoint` has at least one `ActionGroup` with the ID `ActionGroup::DefaultGroup`. By default, navigation items targeting the user's previous scene and all children of the active scene will be placed in the `DefaultGroup`.
 
 To register a navigation action, the crate should call `$g->takeAction($id, $parameters)` where `$id` is the action's identifier, reachable via the `getId()` method on `Action`. `$parameters` is an optional associative array of parameters available to modules responding to the navigation hooks.
 
