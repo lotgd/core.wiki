@@ -21,5 +21,6 @@ The game is not ready to be played or deployed as a playable environment yet :(
 * [[Development Environment|Development Environment]]
 * [[Architecture Overview|Architecture Overview]]
 * [[Scenes|Scenes]]
+* [[Events|Events]]
 * [[Modules|Modules]]
 * [[Console, the dragon prompt|Console, the dragon prompt]]
