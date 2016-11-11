@@ -6,7 +6,7 @@ Thus, we sought to create our own rewrite, codenamed Daenerys :)
 
 ### Status
 
-LotGD (Daenerys) is in heavy development and is not suitable for gameplay right now. Check out the [[Contributing|Contributing]] section to learn how you can help!
+LotGD (Daenerys) is in heavy development and is not suitable for gameplay right now. Check out the [Contributing](https://github.com/lotgd/core/) section of the README to learn how you can help!
 
 ## Overview
 * [[Gameplay Summary|Gameplay Summary]]
