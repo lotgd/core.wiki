@@ -15,6 +15,7 @@ LotGD (Daenerys) is in heavy development and is not suitable for gameplay right 
 The game is not ready to be played or deployed as a playable environment yet :(
 * Installation
 * Basic Administration
+* [[Configuration|Configuration]]
 
 ## Development
 * Development Environment
