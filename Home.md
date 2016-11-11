@@ -18,9 +18,8 @@ The game is not ready to be played or deployed as a playable environment yet :(
 * [[Configuration|Configuration]]
 
 ## Development
-* Development Environment
+* [[Development Environment|Development Environment]]
 * [[Architecture Overview|Architecture Overview]]
-* Scenes
-* Modules
-* Module Development
-* Console, the dragon prompt
+* [[Scenes|Scenes]]
+* [[Modules|Modules]]
+* [[Console, the dragon prompt|Console, the dragon prompt]]
