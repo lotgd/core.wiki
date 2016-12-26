@@ -30,7 +30,23 @@ One common type of event is called a _hook_, which is just an event where the ca
 
 For the purposes of this overview, let's talk about a realm (or world) centered around a simplified representation of the [Lonely Mountain](https://en.wikipedia.org/wiki/Lonely_Mountain) from JRR Tolkien's The Hobbit. See the diagram below representing the places, or _scenes_ as we call them, where the user can go in this world:
 
-![Lonely Mountain Scenes](https://github.com/lotgd/design/blob/master/wiki/lonely-mountain.png)
+```
+
+                                    Lonely Mountain  ─────── Mirkwood
+                                            │
+                                  ┌─────────┴─────────┐
+                                  │                   │
+                                  │                   │
+                            Throne Room            Forges
+                                  │
+                                  │
+                            ┌─────┴──────┐
+                            │            │
+                            │            │
+                        Traveling     Thorin
+                          Elves
+
+```
 
 Some notes about gameplay in this realm:
 
