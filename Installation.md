@@ -32,10 +32,10 @@ What does this do?
 
 Now you're ready to install the core and the crate code, again using composer:
 
-``
+```
 composer require lotgd/core v0.3.2-alpha
 composer require lotgd/crate-graphql v0.3.1-alpha
-``
+```
 
 ## Start up the test server
 
