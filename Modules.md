@@ -6,7 +6,7 @@ See [[Finding and Installing Modules|Finding and Installing Modules]] to learn m
 1. Make a module by starting with the code in the `module-project` repo:
 ```
 # --no-secure-http is temporarily required while we setup HTTPS on code.lot.gd
-composer create-project --no-secure-http --repository http://code.lot.gd -s dev lotgd/module-project fancymodule
+composer create-project --repository https://raw.githubusercontent.com/lotgd/packages/master/build/packages.json -s dev lotgd/module-project fancymodule
 ```
 This creates a new directory, `fancymodule`, with some boilerplate code.
 
